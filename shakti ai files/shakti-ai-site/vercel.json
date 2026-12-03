@@ -1,0 +1,11 @@
+{
+  "outputDirectory": "public",
+  "functions": { "api/chat.js": { "maxDuration": 60 } },
+  "headers": [
+    { "source": "/sw.js", "headers": [
+      { "key": "Cache-Control", "value": "no-cache" },
+      { "key": "Service-Worker-Allowed", "value": "/" } ] },
+    { "source": "/manifest.json", "headers": [
+      { "key": "Content-Type", "value": "application/manifest+json" } ] }
+  ]
+}
